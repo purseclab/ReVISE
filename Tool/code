@@ -1,0 +1,5 @@
+Software Dependencies
+
+.NET 6.0 SDK (or newer) — for compiling and running C# projects
+Visual Studio 2022 (Community Edition or above) — for building GUI and modules
+OPC Foundation UA . NET Standard Library v1.4+ — for OPC UA client operations
